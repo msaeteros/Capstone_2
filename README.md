@@ -2,8 +2,8 @@
 
 # EmporiUm Sales Territory Sales Report 
 
-# Sales Territory1 : South Carolina | Territory Manager: Len Jensen 
-# Sales Territory2 : Maryland       | Terrirory Manager : Shruti Reddy 
+ Sales Territory1 : South Carolina | Territory Manager: Len Jensen 
+ Sales Territory2 : Maryland       | Terrirory Manager : Shruti Reddy 
 
 Analyzing and comparing sales in South Carolina and Maryland 
 
