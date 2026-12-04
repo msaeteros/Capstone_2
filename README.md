@@ -8,6 +8,21 @@
 
 Analyzing and comparing sales in South Carolina and Maryland 
 
-Jupyter Notebook 
-- Outline Step 1 through 6
-- Use to include full Core Marketing Analysis 
+- Analyze sales performance across Maryland and South Carolina
+- Retrieve and identify top-performing stores and product categories
+- Examine monthly revenue
+- Provide recommendations for growth opportunities
+
+Tools
+
+- Jupyter Notebook
+- Powerpoint
+- Visual Studio Code 
+
+
+
+
+
+
+
+
